@@ -2138,7 +2138,8 @@
   },{passive:true});
   // Dokunmatik ekranda ilk dokunuş baloncuğu açar, ikinci dokunuş şarkıya gider
   tip.addEventListener('click',e=>{
-    if(matchMedia('(hover:none)').matches&&!tip.classList.contains('open')){e.preventDefault();tip.classList.add('open')}
+    if(matchMedia('(hover:none)').matches&&!tip.classList.contains('open')){e.preventDefault();tip.classList.add('open');return}
+    try{window.goatcounter&&window.goatcounter.count&&window.goatcounter.count({path:'sarki-eclipse',title:'Easter egg: Eclipse açıldı',event:true})}catch(e){}
   });
   document.addEventListener('click',e=>{if(!tip.contains(e.target))tip.classList.remove('open')});
 }
