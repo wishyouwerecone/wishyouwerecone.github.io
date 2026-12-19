@@ -2126,6 +2126,7 @@
       document.body.appendChild(d);
       d.addEventListener('animationend',()=>d.remove());
     }
+    try{window.goatcounter&&window.goatcounter.count&&window.goatcounter.count({path:'kozalak-bulundu',title:'Easter egg: kozalak bulundu',event:true})}catch(e){}
     setTimeout(()=>thanks.classList.add('on'),900);
     setTimeout(()=>thanks.classList.remove('on'),6500);
     setTimeout(()=>tip.classList.add('on'),7400);
@@ -2143,5 +2144,7 @@
 }
 </script>
 
+<!-- Ziyaretçi sayacı: GoatCounter (çerezsiz, kişisel veri toplamaz) -->
+<script data-goatcounter="https://wishyouwerecone.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
